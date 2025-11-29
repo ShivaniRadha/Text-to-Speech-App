@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    /* White background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #ffffff;
+    /* White container */
+    padding: 25px;
+    width: 350px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    color: #000000;
+}
+
+/* TYPE BOX – white */
+textarea {
+    width: 100%;
+    height: 120px;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    background: #ffffff;
+    /* White */
+    color: #000000;
+    /* Black text */
+}
+
+/* ONLY SPEAK BUTTON BLACK */
+.speak-btn {
+    width: 100%;
+    padding: 12px;
+    background: #000000;
+    /* Black button */
+    color: #ffffff;
+    /* White text */
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.speak-btn:hover {
+    background: #333333;
+}
+
+/* Voice button normal (you can change if needed) */
+.voice-btn {
+    width: 100%;
+    padding: 12px;
+    background: #4a6cf7;
+    /* Default blue */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.voice-btn:hover {
+    background: #3452d3;
+}
